@@ -10,18 +10,18 @@ every hour using [public OVH APIs](https://eu.api.ovh.com/console/?section=%2For
 <!-- Do not change part below, it will be automatically replaced by GHA -->
 
 <!-- Start status -->
-<!-- generated at Tue Dec  1 12:18:23 UTC 2026 -->
+<!-- generated at Wed Dec  2 11:20:09 UTC 2026 -->
 | Region | Subsidiary | Dedicated | Eco |
 |--------|------------ | --- | --- |
-| EUROPE | CZ | [`9959`](metal/CZ.json) (2026-11-27 10:09) | [`9959`](eco/CZ.json) (2026-11-27 10:09) |
+| EUROPE | CZ | [`9959`](metal/CZ.json) (2026-12-01 12:18) | [`9959`](eco/CZ.json) (2026-12-01 12:18) |
 | | DE | [`9959`](metal/DE.json) (2026-12-01 12:18) | [`9959`](eco/DE.json) (2026-12-01 12:18) |
 | | ES | [`9959`](metal/ES.json) (2026-12-01 12:18) | [`9959`](eco/ES.json) (2026-12-01 12:18) |
-| | FI | [`9959`](metal/FI.json) (2026-11-27 10:09) | [`9959`](eco/FI.json) (2026-11-27 10:09) |
+| | FI | [`9959`](metal/FI.json) (2026-12-01 12:18) | [`9959`](eco/FI.json) (2026-12-01 12:18) |
 | | FR | [`9959`](metal/FR.json) (2026-12-01 12:18) | [`9959`](eco/FR.json) (2026-12-01 12:18) |
 | | GB | [`9959`](metal/GB.json) (2026-12-01 12:18) | [`9959`](eco/GB.json) (2026-12-01 12:18) |
 | | IE | [`9959`](metal/IE.json) (2026-12-01 12:18) | [`9959`](eco/IE.json) (2026-12-01 12:18) |
 | | IT | [`9959`](metal/IT.json) (2026-12-01 12:18) | [`9959`](eco/IT.json) (2026-12-01 12:18) |
-| | LT | [`9959`](metal/LT.json) (2026-11-27 10:09) | [`9959`](eco/LT.json) (2026-11-27 10:09) |
+| | LT | [`9959`](metal/LT.json) (2026-12-01 12:18) | [`9959`](eco/LT.json) (2026-12-01 12:18) |
 | | MA | [`9959`](metal/MA.json) (2026-12-01 12:18) | [`9959`](eco/MA.json) (2026-12-01 12:18) |
 | | NL | [`9959`](metal/NL.json) (2026-12-01 12:18) | [`9959`](eco/NL.json) (2026-12-01 12:18) |
 | | PL | [`9959`](metal/PL.json) (2026-12-01 12:18) | [`9959`](eco/PL.json) (2026-12-01 12:18) |
@@ -36,7 +36,7 @@ every hour using [public OVH APIs](https://eu.api.ovh.com/console/?section=%2For
 | | SG | [`9959`](metal/SG.json) (2026-12-01 12:18) | [`9959`](eco/SG.json) (2026-12-01 12:18) |
 | | WE | [`9959`](metal/WE.json) (2026-12-01 12:18) | [`9959`](eco/WE.json) (2026-12-01 12:18) |
 | | WS | [`9959`](metal/WS.json) (2026-12-01 12:18) | [`9959`](eco/WS.json) (2026-12-01 12:18) |
-| USA | US | [`9959`](metal/US.json) (2026-11-27 10:09) | [`9959`](eco/US.json) (2026-11-27 10:09) |
+| USA | US | [`9959`](metal/US.json) (2026-12-02 11:20) | [`9959`](eco/US.json) (2026-12-02 11:20) |
 <!-- End status -->
 
 ## Regions
